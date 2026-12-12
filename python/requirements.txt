@@ -1,0 +1,36 @@
+
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+
+# MySQL Database
+sqlalchemy
+alembic
+pymysql[rsa]
+
+# Authentication
+pyjwt
+pwdlib[argon2]
+email-validator
+
+# Data Processing
+pandas
+numpy
+openpyxl
+
+# Machine Learning
+scikit-learn
+xgboost
+joblib
+
+# Background Tasks
+celery
+redis
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+ruff

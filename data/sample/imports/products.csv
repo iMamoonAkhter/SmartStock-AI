@@ -1,0 +1,4 @@
+sku,barcode,name,category,purchase_price,selling_price,minimum_stock,unit,supplier
+DEMO-MILK-001,000896400000001,Demo Milk 1 Liter,Demo Dairy,250.00,280.00,10.000,pcs,Demo ABC Distributor
+DEMO-BREAD-001,000896400000002,Demo Bread Large,Demo Bakery,130.00,150.00,8.000,pcs,Demo Local Bakery
+DEMO-RICE-001,000896400000003,Demo Rice 5 KG,Demo Grocery,1500.00,1650.00,5.000,bag,

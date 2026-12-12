@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Environments, dependencies, generated output
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+coverage/
+*.py[cod]
+*.log
+
+# Private datasets, uploads, and trained models
+data/raw/
+data/processed/
+data/uploads/
+python/app/ml/artifacts/
+
+# Local editor / operating-system state
+.idea/
+.DS_Store
+Thumbs.db

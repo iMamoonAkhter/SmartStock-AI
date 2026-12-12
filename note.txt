@@ -1,0 +1,13 @@
+create store: python scripts/create_initial_admin.py
+password: Sandhu@123456789
+email: mamoonakhter@example.com
+Store name: Sandhu
+Store Code: 0000
+Admin Full Name: Mamoon Akhter
+
+First Admin Create code:
+cd "/d/WEB Dev/AI Full Stack Application Projects/SmartStock-AI/python"
+source .venv/Scripts/activate
+python scripts/create_initial_admin.py
+
+python run krny ka tariqa  python -m app
